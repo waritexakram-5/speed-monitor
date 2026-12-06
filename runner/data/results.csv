@@ -5919,3 +5919,11 @@ round_id,timestamp,site,url,strategy,status,score,fcp_ms,lcp_ms,tbt_ms,cls,si_ms
 20261205-2312,2026-12-05T23:12:53,zee-official,https://zee-official.com/,desktop,ok,65,508,1261,793,0.015,2179,230,4015,364,1107,
 20261205-2312,2026-12-05T23:12:53,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,98,302,1153,5,0.002,919,24,3636,363,689,
 20261205-2312,2026-12-05T23:12:53,nalgene,https://nalgene.com/,desktop,ok,92,433,1603,56,0.036,1620,8,7000,151,1223,
+20261206-0458,2026-12-06T04:58:52,waritex,https://eg.waritex.com/,mobile,ok,86,1653,2553,413,0.002,2634,50,1412,46,819,
+20261206-0458,2026-12-06T04:58:52,zee-official,https://zee-official.com/,mobile,ok,43,2277,13951,1146,0,6259,240,3545,351,897,
+20261206-0458,2026-12-06T04:58:52,curatingcambridge,https://curatingcambridge.co.uk/,mobile,ok,75,1224,7276,0,0.001,3594,46,3855,358,1014,
+20261206-0458,2026-12-06T04:58:52,nalgene,https://nalgene.com/,mobile,ok,63,2101,10507,126,0.125,5737,9,6626,151,1243,
+20261206-0458,2026-12-06T04:58:52,waritex,https://eg.waritex.com/,desktop,ok,100,435,522,20,0.008,698,102,543,38,674,
+20261206-0458,2026-12-06T04:58:52,zee-official,https://zee-official.com/,desktop,ok,70,503,1461,543,0.013,1819,240,3981,352,1090,
+20261206-0458,2026-12-06T04:58:52,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,98,296,1121,0,0.001,794,13,3337,311,1123,
+20261206-0458,2026-12-06T04:58:52,nalgene,https://nalgene.com/,desktop,error,,,,,,,,,,,The operation was aborted due to timeout
