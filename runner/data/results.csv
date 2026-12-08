@@ -5959,3 +5959,11 @@ round_id,timestamp,site,url,strategy,status,score,fcp_ms,lcp_ms,tbt_ms,cls,si_ms
 20261207-1300,2026-12-07T13:00:22,zee-official,https://zee-official.com/,desktop,ok,45,503,3061,1571,0.012,3590,64,4083,349,464,
 20261207-1300,2026-12-07T13:00:22,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,98,366,1121,29,0.002,937,15,3253,296,556,
 20261207-1300,2026-12-07T13:00:22,nalgene,https://nalgene.com/,desktop,error,,,,,,,,,,,The operation was aborted due to timeout
+20261208-0321,2026-12-08T03:21:23,waritex,https://eg.waritex.com/,mobile,ok,96,1807,2182,142,0.002,2152,64,441,19,443,
+20261208-0321,2026-12-08T03:21:23,zee-official,https://zee-official.com/,mobile,ok,36,2441,12901,2163,0.001,7702,69,3631,342,626,
+20261208-0321,2026-12-08T03:21:23,curatingcambridge,https://curatingcambridge.co.uk/,mobile,ok,78,1221,5926,1,0.001,3011,42,3554,301,643,
+20261208-0321,2026-12-08T03:21:23,nalgene,https://nalgene.com/,mobile,ok,74,2113,4247,82,0.125,5803,9,6592,147,1280,
+20261208-0321,2026-12-08T03:21:23,waritex,https://eg.waritex.com/,desktop,ok,98,443,488,23,0.077,1204,434,544,39,836,
+20261208-0321,2026-12-08T03:21:23,zee-official,https://zee-official.com/,desktop,ok,52,532,1977,1871,0.012,3945,48,4048,343,966,
+20261208-0321,2026-12-08T03:21:23,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,98,299,961,0,0.002,992,16,3510,370,1063,
+20261208-0321,2026-12-08T03:21:23,nalgene,https://nalgene.com/,desktop,ok,90,514,1177,176,0.036,1911,9,7027,155,948,
