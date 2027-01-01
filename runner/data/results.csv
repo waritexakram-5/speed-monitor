@@ -6575,3 +6575,11 @@ round_id,timestamp,site,url,strategy,status,score,fcp_ms,lcp_ms,tbt_ms,cls,si_ms
 20270101-0832,2027-01-01T08:32:03,zee-official,https://zee-official.com/,desktop,error,,,,,,,,,,,The operation was aborted due to timeout
 20270101-0832,2027-01-01T08:32:03,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,99,292,921,0,0.002,717,207,4670,318,816,
 20270101-0832,2027-01-01T08:32:03,nalgene,https://nalgene.com/,desktop,ok,99,457,589,34,0.036,1358,208,3274,139,1338,
+20270101-1736,2027-01-01T17:36:52,waritex,https://eg.waritex.com/,mobile,ok,98,1805,2180,0,0.003,1805,26,738,28,1042,
+20270101-1736,2027-01-01T17:36:52,zee-official,https://zee-official.com/,mobile,error,,,,,,,,,,,The operation was aborted due to timeout
+20270101-1736,2027-01-01T17:36:52,curatingcambridge,https://curatingcambridge.co.uk/,mobile,ok,78,1226,5626,0,0.001,3200,222,4612,277,438,
+20270101-1736,2027-01-01T17:36:52,nalgene,https://nalgene.com/,mobile,ok,89,1999,2350,220,0.01,4818,90,2643,129,396,
+20270101-1736,2027-01-01T17:36:52,waritex,https://eg.waritex.com/,desktop,ok,100,439,561,0,0.006,646,84,876,58,761,
+20270101-1736,2027-01-01T17:36:52,zee-official,https://zee-official.com/,desktop,error,,,,,,,,,,,HTTP 500: Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requested because the page stopped responding.
+20270101-1736,2027-01-01T17:36:52,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,99,293,961,0,0.002,908,265,4638,301,905,
+20270101-1736,2027-01-01T17:36:52,nalgene,https://nalgene.com/,desktop,ok,97,461,591,105,0.036,1393,103,3278,139,772,
