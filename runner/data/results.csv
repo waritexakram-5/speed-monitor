@@ -6583,3 +6583,11 @@ round_id,timestamp,site,url,strategy,status,score,fcp_ms,lcp_ms,tbt_ms,cls,si_ms
 20270101-1736,2027-01-01T17:36:52,zee-official,https://zee-official.com/,desktop,error,,,,,,,,,,,HTTP 500: Lighthouse returned error: PAGE_HUNG. Lighthouse was unable to reliably load the URL you requested because the page stopped responding.
 20270101-1736,2027-01-01T17:36:52,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,99,293,961,0,0.002,908,265,4638,301,905,
 20270101-1736,2027-01-01T17:36:52,nalgene,https://nalgene.com/,desktop,ok,97,461,591,105,0.036,1393,103,3278,139,772,
+20270101-2358,2027-01-01T23:58:10,waritex,https://eg.waritex.com/,mobile,ok,93,1807,2332,0,0.129,1807,29,738,28,1050,
+20270101-2358,2027-01-01T23:58:10,zee-official,https://zee-official.com/,mobile,error,,,,,,,,,,,The operation was aborted due to timeout
+20270101-2358,2027-01-01T23:58:10,curatingcambridge,https://curatingcambridge.co.uk/,mobile,ok,79,1226,5626,0,0.001,3001,255,4576,268,730,
+20270101-2358,2027-01-01T23:58:10,nalgene,https://nalgene.com/,mobile,ok,91,1981,2191,163,0.01,5011,110,2653,129,776,
+20270101-2358,2027-01-01T23:58:10,waritex,https://eg.waritex.com/,desktop,ok,100,425,521,14,0.006,575,14,896,60,494,
+20270101-2358,2027-01-01T23:58:10,zee-official,https://zee-official.com/,desktop,error,,,,,,,,,,,The operation was aborted due to timeout
+20270101-2358,2027-01-01T23:58:10,curatingcambridge,https://curatingcambridge.co.uk/,desktop,ok,99,291,944,0,0.002,878,319,4713,320,930,
+20270101-2358,2027-01-01T23:58:10,nalgene,https://nalgene.com/,desktop,ok,99,456,589,21,0.035,1266,100,3190,139,1271,
